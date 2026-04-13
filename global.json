@@ -3,7 +3,7 @@
     "allowPrerelease": false
   },
   "msbuild-sdks": {
-    "Microsoft.Build.NoTargets": "2.0.1",
+    "Microsoft.Build.NoTargets": "3.7.134",
     "Microsoft.Build.CentralPackageVersions": "2.0.79"
   }
 }
